@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+ <div class="register-container">
+    <div class="register-card">
+    <h2>Register</h2>
+    <p>Create your account to start exploring books.</p>
+
+    <form action = "login.html">
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\user.png" alt="Name Icon">
+        </span>
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\user-male.png" alt="Username Icon">
+        </span>
+        <input type="text" placeholder="Username" required>
+      </div>
+
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\new-post.png" alt="Email Icon">
+        </span>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\lock.png" alt="Password Icon">
+        </span>
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\lock.png" alt="Confirm Password Icon">
+        </span>
+        <input type="password" placeholder="Confirm Password" required>
+      </div>
+
+      <div class="input-group">
+        <span class="input-icon">
+          <img src="assests\book (1).png" alt="Category Icon">
+        </span>
+        <select required>
+          <option value="" disabled selected>Select Favorite Category</option>
+          <option value="novels">Novels</option>
+          <option value="science-fiction">Science Fiction</option>
+          <option value="biography">Biography</option>
+          <option value="history">History</option>
+          <option value="self-help">Self Help</option>
+        </select>
+      </div>
+
+      <button type="submit" class="register-btn">Register</button>
+    </form>
+
+    <p class="login-text">
+      Already have an account? <a href="login.html">Login</a>
+    </p>
+  </div>
+ </div>
+</body>
+</html>
